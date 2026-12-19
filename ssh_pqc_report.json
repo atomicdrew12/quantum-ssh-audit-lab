@@ -1,0 +1,297 @@
+{
+  "generated_utc": "2026-12-19T22:49:12+00:00",
+  "tool": "ssh_pqc_audit.py",
+  "local_openssh": {
+    "ssh_version": "OpenSSH_10.3p1 Debian-4, OpenSSL 3.6.3 9 Jun 2026",
+    "supported_kex": [
+      "diffie-hellman-group1-sha1",
+      "diffie-hellman-group14-sha1",
+      "diffie-hellman-group14-sha256",
+      "diffie-hellman-group16-sha512",
+      "diffie-hellman-group18-sha512",
+      "diffie-hellman-group-exchange-sha1",
+      "diffie-hellman-group-exchange-sha256",
+      "ecdh-sha2-nistp256",
+      "ecdh-sha2-nistp384",
+      "ecdh-sha2-nistp521",
+      "curve25519-sha256",
+      "curve25519-sha256@libssh.org",
+      "sntrup761x25519-sha512",
+      "sntrup761x25519-sha512@openssh.com",
+      "mlkem768x25519-sha256"
+    ],
+    "supports_mlkem768x25519": true,
+    "supports_sntrup761x25519": true
+  },
+  "results": [
+    {
+      "target": "github.com",
+      "reachable": true,
+      "server_banner": "SSH-2.0-f2a366d0",
+      "algorithms": {
+        "kex_algorithms": [
+          "mlkem768x25519-sha256",
+          "sntrup761x25519-sha512",
+          "sntrup761x25519-sha512@openssh.com",
+          "ecdh-sha2-nistp521",
+          "ecdh-sha2-nistp384",
+          "curve25519-sha256",
+          "curve25519-sha256@libssh.org",
+          "ecdh-sha2-nistp256",
+          "diffie-hellman-group-exchange-sha256",
+          "kex-strict-s-v00@openssh.com"
+        ],
+        "server_host_key_algorithms": [
+          "rsa-sha2-512",
+          "rsa-sha2-256",
+          "ssh-ed25519",
+          "ecdsa-sha2-nistp256",
+          "ssh-rsa"
+        ],
+        "encryption_algorithms_client_to_server": [
+          "chacha20-poly1305@openssh.com",
+          "aes256-gcm@openssh.com",
+          "aes128-gcm@openssh.com",
+          "aes256-ctr",
+          "aes192-ctr",
+          "aes128-ctr"
+        ],
+        "encryption_algorithms_server_to_client": [
+          "chacha20-poly1305@openssh.com",
+          "aes256-gcm@openssh.com",
+          "aes128-gcm@openssh.com",
+          "aes256-ctr",
+          "aes192-ctr",
+          "aes128-ctr"
+        ],
+        "mac_algorithms_client_to_server": [
+          "hmac-sha2-512-etm@openssh.com",
+          "hmac-sha2-256-etm@openssh.com",
+          "hmac-sha2-512",
+          "hmac-sha2-256"
+        ],
+        "mac_algorithms_server_to_client": [
+          "hmac-sha2-512-etm@openssh.com",
+          "hmac-sha2-256-etm@openssh.com",
+          "hmac-sha2-512",
+          "hmac-sha2-256"
+        ],
+        "compression_algorithms_client_to_server": [
+          "none",
+          "zlib@openssh.com"
+        ],
+        "compression_algorithms_server_to_client": [
+          "none",
+          "zlib@openssh.com"
+        ]
+      },
+      "hybrid_pqc_kex_offered": [
+        "mlkem768x25519-sha256",
+        "sntrup761x25519-sha512",
+        "sntrup761x25519-sha512@openssh.com"
+      ],
+      "pqc_status": "PROTECTED (Hybrid PQC KEX)",
+      "weak_legacy_algorithms": [],
+      "host_key_algorithms": [
+        "rsa-sha2-512",
+        "rsa-sha2-256",
+        "ssh-ed25519",
+        "ecdsa-sha2-nistp256",
+        "ssh-rsa"
+      ],
+      "legacy_ssh_rsa_host_key_offered": true,
+      "pq_hybrid_host_key_offered": [],
+      "grc_risk_rating": "LOW"
+    },
+    {
+      "target": "gitlab.com",
+      "reachable": true,
+      "server_banner": "SSH-2.0-GitLab-SSHD",
+      "algorithms": {
+        "kex_algorithms": [
+          "mlkem768x25519-sha256",
+          "curve25519-sha256",
+          "curve25519-sha256@libssh.org",
+          "ecdh-sha2-nistp256",
+          "ecdh-sha2-nistp384",
+          "ecdh-sha2-nistp521",
+          "diffie-hellman-group14-sha256",
+          "diffie-hellman-group14-sha1",
+          "kex-strict-s-v00@openssh.com"
+        ],
+        "server_host_key_algorithms": [
+          "ecdsa-sha2-nistp256",
+          "ssh-ed25519",
+          "ssh-mldsa44-ed25519",
+          "rsa-sha2-256",
+          "rsa-sha2-512",
+          "ssh-rsa"
+        ],
+        "encryption_algorithms_client_to_server": [
+          "aes128-gcm@openssh.com",
+          "aes256-gcm@openssh.com",
+          "chacha20-poly1305@openssh.com",
+          "aes128-ctr",
+          "aes192-ctr",
+          "aes256-ctr"
+        ],
+        "encryption_algorithms_server_to_client": [
+          "aes128-gcm@openssh.com",
+          "aes256-gcm@openssh.com",
+          "chacha20-poly1305@openssh.com",
+          "aes128-ctr",
+          "aes192-ctr",
+          "aes256-ctr"
+        ],
+        "mac_algorithms_client_to_server": [
+          "hmac-sha2-256-etm@openssh.com",
+          "hmac-sha2-512-etm@openssh.com",
+          "hmac-sha2-256",
+          "hmac-sha2-512",
+          "hmac-sha1",
+          "hmac-sha1-96"
+        ],
+        "mac_algorithms_server_to_client": [
+          "hmac-sha2-256-etm@openssh.com",
+          "hmac-sha2-512-etm@openssh.com",
+          "hmac-sha2-256",
+          "hmac-sha2-512",
+          "hmac-sha1",
+          "hmac-sha1-96"
+        ],
+        "compression_algorithms_client_to_server": [
+          "none"
+        ],
+        "compression_algorithms_server_to_client": [
+          "none"
+        ]
+      },
+      "hybrid_pqc_kex_offered": [
+        "mlkem768x25519-sha256"
+      ],
+      "pqc_status": "PROTECTED (Hybrid PQC KEX)",
+      "weak_legacy_algorithms": [
+        "kex:diffie-hellman-group14-sha1",
+        "mac:hmac-sha1",
+        "mac:hmac-sha1-96"
+      ],
+      "host_key_algorithms": [
+        "ecdsa-sha2-nistp256",
+        "ssh-ed25519",
+        "ssh-mldsa44-ed25519",
+        "rsa-sha2-256",
+        "rsa-sha2-512",
+        "ssh-rsa"
+      ],
+      "legacy_ssh_rsa_host_key_offered": true,
+      "pq_hybrid_host_key_offered": [
+        "ssh-mldsa44-ed25519"
+      ],
+      "grc_risk_rating": "HIGH"
+    },
+    {
+      "target": "git.savannah.gnu.org",
+      "reachable": true,
+      "server_banner": "SSH-2.0-OpenSSH_7.6p1 Trisquel_GNU/Linux_9.0-1",
+      "algorithms": {
+        "kex_algorithms": [
+          "curve25519-sha256",
+          "curve25519-sha256@libssh.org",
+          "ecdh-sha2-nistp256",
+          "ecdh-sha2-nistp384",
+          "ecdh-sha2-nistp521",
+          "diffie-hellman-group-exchange-sha256",
+          "diffie-hellman-group16-sha512",
+          "diffie-hellman-group18-sha512",
+          "diffie-hellman-group14-sha256",
+          "diffie-hellman-group14-sha1"
+        ],
+        "server_host_key_algorithms": [
+          "ssh-rsa",
+          "rsa-sha2-512",
+          "rsa-sha2-256",
+          "ecdsa-sha2-nistp256",
+          "ssh-ed25519"
+        ],
+        "encryption_algorithms_client_to_server": [
+          "chacha20-poly1305@openssh.com",
+          "aes128-ctr",
+          "aes192-ctr",
+          "aes256-ctr",
+          "aes128-gcm@openssh.com",
+          "aes256-gcm@openssh.com"
+        ],
+        "encryption_algorithms_server_to_client": [
+          "chacha20-poly1305@openssh.com",
+          "aes128-ctr",
+          "aes192-ctr",
+          "aes256-ctr",
+          "aes128-gcm@openssh.com",
+          "aes256-gcm@openssh.com"
+        ],
+        "mac_algorithms_client_to_server": [
+          "umac-64-etm@openssh.com",
+          "umac-128-etm@openssh.com",
+          "hmac-sha2-256-etm@openssh.com",
+          "hmac-sha2-512-etm@openssh.com",
+          "hmac-sha1-etm@openssh.com",
+          "umac-64@openssh.com",
+          "umac-128@openssh.com",
+          "hmac-sha2-256",
+          "hmac-sha2-512",
+          "hmac-sha1"
+        ],
+        "mac_algorithms_server_to_client": [
+          "umac-64-etm@openssh.com",
+          "umac-128-etm@openssh.com",
+          "hmac-sha2-256-etm@openssh.com",
+          "hmac-sha2-512-etm@openssh.com",
+          "hmac-sha1-etm@openssh.com",
+          "umac-64@openssh.com",
+          "umac-128@openssh.com",
+          "hmac-sha2-256",
+          "hmac-sha2-512",
+          "hmac-sha1"
+        ],
+        "compression_algorithms_client_to_server": [
+          "none",
+          "zlib@openssh.com"
+        ],
+        "compression_algorithms_server_to_client": [
+          "none",
+          "zlib@openssh.com"
+        ]
+      },
+      "hybrid_pqc_kex_offered": [],
+      "pqc_status": "VULNERABLE (Classical-only KEX)",
+      "weak_legacy_algorithms": [
+        "kex:diffie-hellman-group14-sha1",
+        "mac:hmac-sha1",
+        "mac:hmac-sha1-etm@openssh.com",
+        "mac:umac-64-etm@openssh.com",
+        "mac:umac-64@openssh.com"
+      ],
+      "host_key_algorithms": [
+        "ssh-rsa",
+        "rsa-sha2-512",
+        "rsa-sha2-256",
+        "ecdsa-sha2-nistp256",
+        "ssh-ed25519"
+      ],
+      "legacy_ssh_rsa_host_key_offered": true,
+      "pq_hybrid_host_key_offered": [],
+      "grc_risk_rating": "HIGH"
+    }
+  ],
+  "summary": {
+    "targets_scanned": 3,
+    "reachable": 3,
+    "hybrid_pqc_protected": 2,
+    "classical_only_kex": 1,
+    "weak_legacy_found": 2,
+    "grc_high": 2,
+    "grc_medium": 0,
+    "grc_low": 1,
+    "grc_unknown": 0
+  }
+}
